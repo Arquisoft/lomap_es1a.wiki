@@ -13,5 +13,6 @@ Se debe revisar e investigar en que consiste SOLID para la futura implementació
 No hay nada que revisar, puesto que es la primera sesión, y lo que se ha hecho ha sido ir conociendonos entre los integrantes del grupo.
 
 ##Breve descripción de decisiones tomadas
+
 Se añadío al README del proyecto los nombres de los integrantes,creando una rama cada uno, para familiarizarnos con el funcionamiento y 
 el flujo de trabajo de git.
