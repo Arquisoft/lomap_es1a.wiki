@@ -10,7 +10,7 @@ Se debe revisar e investigar en que consiste SOLID para la futura implementació
 
 ## Revisión de estado de tareas
 
-No hay nada que revisar, puesto que es la primera sesión, y lo que se ha hecho ha sido ir conociendonos entre los integrantes del grupo.
+No hay nada que revisar, puesto que es la primera sesión, y lo que se ha hecho ha sido ir conociendonos entre los integrantes del grupo
 
 ##Breve descripción de decisiones tomadas
 
