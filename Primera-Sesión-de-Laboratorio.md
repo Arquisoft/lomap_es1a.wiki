@@ -6,8 +6,11 @@
 - Pedro García-Cañal Sánchez
 
 ## Acuerdo del reparto de trabajo adoptados para la próxima sesión
+Se debe revisar e investigar en que consiste SOLID para la futura implementación en el proyecto
 
 ## Revisión de estado de tareas
+
+No hay nada que revisar, puesto que es la primera sesión, y lo que se ha hecho ha sido ir conociendonos entre los integrantes del grupo.
 
 ##Breve descripción de decisiones tomadas
 Se añadío al README del proyecto los nombres de los integrantes,creando una rama cada uno, para familiarizarnos con el funcionamiento y 
