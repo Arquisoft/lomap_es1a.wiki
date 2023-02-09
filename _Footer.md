@@ -1,0 +1,1 @@
+En esta página se muestra toda la información relacionada con las actas de las reuniones.
