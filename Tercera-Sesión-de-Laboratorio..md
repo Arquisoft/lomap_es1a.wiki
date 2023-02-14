@@ -7,19 +7,19 @@
 
 ## Acuerdo del reparto de trabajo adoptados para la próxima sesión
 
-- [#9]
-- #11
-- #10
-- #12
-- #13
-- #15
-- #14
-- #20
-- #21
-- #22
-- #23
-- #24
-- #25
+- [#9](https://github.com/Arquisoft/lomap_es1a/issues/9)
+- [#11](https://github.com/Arquisoft/lomap_es1a/issues/11)
+- [#10](https://github.com/Arquisoft/lomap_es1a/issues/10)
+- [#12](https://github.com/Arquisoft/lomap_es1a/issues/12)
+- [#13](https://github.com/Arquisoft/lomap_es1a/issues/14)
+- [#15](https://github.com/Arquisoft/lomap_es1a/issues/13)
+- [#14](https://github.com/Arquisoft/lomap_es1a/issues/15)
+- [#20](https://github.com/Arquisoft/lomap_es1a/issues/20)
+- [#21](https://github.com/Arquisoft/lomap_es1a/issues/21)
+- [#22](https://github.com/Arquisoft/lomap_es1a/issues/22)
+- [#23](https://github.com/Arquisoft/lomap_es1a/issues/23)
+- [#24](https://github.com/Arquisoft/lomap_es1a/issues/23)
+- [#25](https://github.com/Arquisoft/lomap_es1a/issues/25)
 
 ## Revisión de estado de tareas
 
