@@ -1,0 +1,36 @@
+# Segunda Sesión de Prácticas de Laboratorio (07/02/2023)
+## Lista de participantes
+- Marcos Caraduje Martínez
+- Adrían Alves Morales
+- Andrés Angel González Granda
+- Pedro García-Cañal Sánchez
+
+## Acuerdo del reparto de trabajo adoptados para la próxima sesión
+
+-#9
+-#11
+-#10
+-#12
+-#13
+-#15
+-#14
+-#20
+-#21
+-#22
+-#23
+-#24
+-#25
+
+## Revisión de estado de tareas
+
+No hay nada que revisar, para esta sesión no había tareas
+
+## Breve descripción de decisiones tomadas
+
+En el equipo se ha decidido realizar una separación entre las dos diferentes partes de la aplicación,
+por un lado irá el back-end; y por otro lado, el front-end.
+
+Por otro lado, para la parte del front-end, el framework que utilizaremos para el desarrollo será React,
+debido a la gran documentación que tenemos a nuestra disposición. Y la capacidad de reutilizar componentes
+que nos brinda la web: https://mui.com/material-ui/
+Lo cual puede facilitar el desarrollo y el aprendizaje, que son los principales objetivos de la asignatura.
