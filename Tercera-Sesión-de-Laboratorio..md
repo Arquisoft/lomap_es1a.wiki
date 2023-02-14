@@ -23,7 +23,7 @@
 
 ## Revisión de estado de tareas
 
-No hay nada que revisar, para esta sesión no había tareas
+Se revisó el estado de la documentación y de los puntos 1, 2 y 3, que se habían planeado para hoy
 
 ## Breve descripción de decisiones tomadas
 
@@ -34,3 +34,7 @@ Por otro lado, para la parte del front-end, el framework que utilizaremos para e
 debido a la gran documentación que tenemos a nuestra disposición. Y la capacidad de reutilizar componentes
 que nos brinda la web: https://mui.com/material-ui/
 Lo cual puede facilitar el desarrollo y el aprendizaje, que son los principales objetivos de la asignatura.
+
+Para la parte del back-end. Lo más adecuado creemos que puede ser utilizar node.js en parte por los mismos
+motivos que utilizamos React, ambos son muy usados y disponemos de una alta documentación de ambas tecnologías 
+en la web.
