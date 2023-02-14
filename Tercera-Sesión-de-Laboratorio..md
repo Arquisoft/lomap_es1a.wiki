@@ -7,15 +7,15 @@
 
 ## Acuerdo del reparto de trabajo adoptados para la próxima sesión
 
--#9
--#11
--#10
--#12
--#13
--#15
--#14
--#20
--#21
+- #9
+- #11
+- #10
+- #12
+- #13
+- #15
+- #14
+- #20
+- #21
 -#22
 -#23
 -#24
