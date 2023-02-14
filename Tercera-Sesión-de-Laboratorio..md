@@ -7,8 +7,10 @@
 
 ## Acuerdo del reparto de trabajo adoptados para la próxima sesión
 
-- [#9](https://github.com/Arquisoft/lomap_es1a/issues/9)
-- [#11](https://github.com/Arquisoft/lomap_es1a/issues/11)
+Issues con el reparto de los puntos de la documentación:
+
+- Apartado 1. [#9](https://github.com/Arquisoft/lomap_es1a/issues/9)
+- Apartado 2. [#11](https://github.com/Arquisoft/lomap_es1a/issues/11)
 - [#10](https://github.com/Arquisoft/lomap_es1a/issues/10)
 - [#12](https://github.com/Arquisoft/lomap_es1a/issues/12)
 - [#13](https://github.com/Arquisoft/lomap_es1a/issues/14)
