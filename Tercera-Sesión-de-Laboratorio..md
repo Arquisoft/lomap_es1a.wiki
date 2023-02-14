@@ -9,19 +9,18 @@
 
 Issues con el reparto de los puntos de la documentación:
 
-- Apartado 1. [#9](https://github.com/Arquisoft/lomap_es1a/issues/9)
-- Apartado 2. [#11](https://github.com/Arquisoft/lomap_es1a/issues/11)
-- [#10](https://github.com/Arquisoft/lomap_es1a/issues/10)
-- [#12](https://github.com/Arquisoft/lomap_es1a/issues/12)
-- [#13](https://github.com/Arquisoft/lomap_es1a/issues/14)
-- [#15](https://github.com/Arquisoft/lomap_es1a/issues/13)
-- [#14](https://github.com/Arquisoft/lomap_es1a/issues/15)
-- [#20](https://github.com/Arquisoft/lomap_es1a/issues/20)
-- [#21](https://github.com/Arquisoft/lomap_es1a/issues/21)
-- [#22](https://github.com/Arquisoft/lomap_es1a/issues/22)
-- [#23](https://github.com/Arquisoft/lomap_es1a/issues/23)
-- [#24](https://github.com/Arquisoft/lomap_es1a/issues/23)
-- [#25](https://github.com/Arquisoft/lomap_es1a/issues/25)
+- Apartado 1 [#9](https://github.com/Arquisoft/lomap_es1a/issues/9)
+- Apartado 2 [#10](https://github.com/Arquisoft/lomap_es1a/issues/10)
+- Apartado 3 [#12](https://github.com/Arquisoft/lomap_es1a/issues/12)
+- Apartado 4 [#14](https://github.com/Arquisoft/lomap_es1a/issues/15)
+- Apartado 5 [#13](https://github.com/Arquisoft/lomap_es1a/issues/14)
+- Apartado 6 [#15](https://github.com/Arquisoft/lomap_es1a/issues/13)
+- Apartado 7 [#20](https://github.com/Arquisoft/lomap_es1a/issues/20)
+- Apartado 8 [#21](https://github.com/Arquisoft/lomap_es1a/issues/21)
+- Apartado 9 [#22](https://github.com/Arquisoft/lomap_es1a/issues/22)
+- Apartado 10 [#23](https://github.com/Arquisoft/lomap_es1a/issues/23)
+- Apartado 11 [#24](https://github.com/Arquisoft/lomap_es1a/issues/23)
+- Apartado 12 [#25](https://github.com/Arquisoft/lomap_es1a/issues/25)
 
 ## Revisión de estado de tareas
 
