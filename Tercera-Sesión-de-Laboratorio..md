@@ -7,7 +7,7 @@
 
 ## Acuerdo del reparto de trabajo adoptados para la próxima sesión
 
-- #9
+- [#9]
 - #11
 - #10
 - #12
@@ -16,10 +16,10 @@
 - #14
 - #20
 - #21
--#22
--#23
--#24
--#25
+- #22
+- #23
+- #24
+- #25
 
 ## Revisión de estado de tareas
 
