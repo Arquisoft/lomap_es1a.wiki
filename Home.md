@@ -6,3 +6,4 @@ En esta página se muestra toda la información relativa a las actas de las reun
 
 ## Reuniones
 - [Reunión 09/02/2023](https://github.com/Arquisoft/lomap_es1a/wiki/Reuni%C3%B3n-09-02-2023)
+- https://github.com/Arquisoft/lomap_es1a/wiki/Tercera-Sesi%C3%B3n-de-Laboratorio.
