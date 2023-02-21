@@ -1,4 +1,4 @@
-# Tercera Sesión de Prácticas de Laboratorio (07/02/2023)
+# Tercera Sesión de Prácticas de Laboratorio (14/02/2023)
 ## Lista de participantes
 - Marcos Caraduje Martínez
 - Adrían Alves Morales
