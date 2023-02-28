@@ -1,21 +1,27 @@
-Quinta Sesión de Prácticas de Laboratorio (28/02/2023)
-Lista de participantes
+# Quinta Sesión de Prácticas de Laboratorio (28/02/2023)
+## Lista de participantes
+- Marcos Caraduje Martínez
+- Adrían Alves Morales
+- Andrés Angel González Granda
+- Pedro García-Cañal Sánchez
 
-    Marcos Caraduje Martínez
-    Adrían Alves Morales
-    Andrés Angel González Granda
-    Pedro García-Cañal Sánchez
+## Acuerdo del reparto de trabajo adoptados para la próxima sesión
 
-Acuerdo del reparto de trabajo adoptados para la próxima sesión
+Se establece como objetivo para la próxima semana implementar la funcionalidad necesaria para que el usuario se pueda loggear en
+la aplicación mediante los PODs de SOLID, y que este una vez loggeado pueda ver un mapa (implementar una API para añadir los mapas)
 
-Para la próxima sesión hemos decidido como equipo que el trabajo de la semana será empezar a "cacharrear" y familiarizarse con el entorno y las diferentes tecnologías (Node.js, React, MongoDB, etc) para tener una mejor idea de como repartir las tareas.
 
-Se establece una reunión para organizar el trabajo y lo que hayamos trajado durante la semana
-Revisión de estado de tareas
+- Andrés y Marcos van a encargarse de los logs con los PODs de SOLID
+- Adrián Alves va a desarrollar las vistas de a aplicación
+- Pedro trabajará en la API de los mapas y en su implementación
 
-La reunión y la sesión de hoy consistía específicamente en una review de la primera release de la documentación del proyecto.
+## Revisión de estado de tareas
 
-El estado de la documentación es el esperado por el equipo, por lo que podemos dar por cumplido el "objetivo" de este primer [milestone](https://github.com/Arquisoft/lomap_es1a/milestone/1)
-Breve descripción de decisiones tomadas
+Finalmente, la reunión que acordamos para el pasado domingo no se produjo. Sin embargo, si que trabajamos e investigamos 
+sobre el funcionamiento y el correcto desarrollo para las diferentes partes de la aplicación, bien sea ojeando y analizando
+proyectos de años pasados, accediendo a páginas de componentes de TypeScript y otros modos de familiarizarnos con la arquitectura
+y las tecnologías que usaremos.
 
-No se toma ninguna decisión arquitectónica, la única decisión que se toma es lo establecido para la próxima sesión y la decisión de ir borrando las ramas que no vayamos a utilizar más o que ya estén mergeadas
+## Breve descripción de decisiones tomadas
+
+Ninguna decisión arquitectónica relevante, más allá de planificar el trabajo de la semana
