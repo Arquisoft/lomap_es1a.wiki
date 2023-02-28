@@ -5,7 +5,7 @@ En esta página se muestra toda la información relativa a las actas de las reun
 - [Segunda Sesión](https://github.com/Arquisoft/lomap_es1a/wiki/Segunda-Sesi%C3%B3n-de-Laboratorio)
 - [Tercera Sesión](https://github.com/Arquisoft/lomap_es1a/wiki/Tercera-Sesi%C3%B3n-de-Laboratorio)
 - [Cuarta Sesión](https://github.com/Arquisoft/lomap_es1a/wiki/Cuarta-Sesi%C3%B3n-de-Laboratorio)
-- [Quinta Sesión](https://github.com/Arquisoft/lomap_es1a/wiki/Quinta-Sesi%C3%B3n-de-Pr%C3%A1cticas-de-Laboratorio)
+- [Quinta Sesión](https://github.com/Arquisoft/lomap_es1a/wiki/Quinta-Sesi%C3%B3n-de-Pr%C3%A1cticas)
 
 ## Reuniones
 - [Reunión 09/02/2023](https://github.com/Arquisoft/lomap_es1a/wiki/Reuni%C3%B3n-09-02-2023)
