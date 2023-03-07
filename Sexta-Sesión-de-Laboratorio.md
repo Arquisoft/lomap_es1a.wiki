@@ -14,7 +14,7 @@
 
 ## Revisión de estado de tareas
 
-Se añadió a la página principal un mapa primitivo, como primera implementación de la API de (MapBox)[https://www.mapbox.com/] junto
+Se añadió a la página principal un mapa primitivo, como primera implementación de la API de - (MapBox)[https://www.mapbox.com/] junto
 con unas primeras vistas de como va a ser la aplicación y como se presentará de cara a los próximos releases.
 Aunque no se añadió nada de código en lo relativo a SOLID, se realizó una cuantiosa investigación operativa, bien en la página de inrupt 
 y en proyectos de otros años, para ir poco a poco familiarizándonos con el funcionamiento de esta nueva tecnología.
