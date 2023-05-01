@@ -1,4 +1,4 @@
-# Duodécima Sesión de Prácticas de Laboratorio (18/04/2023)
+# Duodécima Sesión de Prácticas de Laboratorio (25/04/2023)
 ## Lista de participantes
 - Marcos Caraduje Martínez
 - Andrés Angel González Granda
