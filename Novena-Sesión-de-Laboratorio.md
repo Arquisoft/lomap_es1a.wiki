@@ -1,4 +1,4 @@
-# Octava Sesión de Prácticas de Laboratorio (21/03/2023)
+# Octava Sesión de Prácticas de Laboratorio (28/03/2023)
 ## Lista de participantes
 - Marcos Caraduje Martínez
 - Andrés Angel González Granda
